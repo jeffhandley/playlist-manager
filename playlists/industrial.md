@@ -8,6 +8,9 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 
 - The playlist is defined in this file — this is the source of truth
 - Use the **artist-catalog** skill for rebuilding or updating
+- This draft is incomplete: review unmatched releases, editions, dates, duplicates, language, and playlist preferences before syncing
+- Hocico is limited to one English-language track pending language review; only one Spahn Ranch album has been matched
+- Apoptygma Berzerk's "→" is omitted because Apple Music returned a song URL without a slug
 
 ### Ordering
 
