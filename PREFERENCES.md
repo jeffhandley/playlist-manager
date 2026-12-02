@@ -266,6 +266,117 @@ The following individual songs should **never** be added to any playlist (unless
 - **"Don't Tell Me You Love Me"** by Night Ranger
   - Reason: Removed from an Apple Music playlist
 
+- **"Syncussion (Underviewer)"** by Front 242
+  - Reason: Removed from an Apple Music playlist
+
+- **"Mood (Underviewer)"** by Front 242
+  - Reason: Removed from an Apple Music playlist
+
+- **"Principle (2trax)"** by Front 242
+  - Reason: Removed from an Apple Music playlist
+
+- **"U-Men (Instrumental)"** by Front 242
+  - Reason: Removed from an Apple Music playlist
+
+- **"Kampfbereit (Instrumental)"** by Front 242
+  - Reason: Removed from an Apple Music playlist
+
+- **"See the Future"** by Front 242
+  - Reason: Removed from an Apple Music playlist
+
+- **"99%"** by Meat Beat Manifesto
+  - Reason: Removed from an Apple Music playlist
+
+- **"Rammlied"** by Rammstein
+  - Reason: Removed from an Apple Music playlist
+
+- **"Ich tu dir weh"** by Rammstein
+  - Reason: Removed from an Apple Music playlist
+
+- **"Waidmanns Heil"** by Rammstein
+  - Reason: Removed from an Apple Music playlist
+
+- **"Haifisch"** by Rammstein
+  - Reason: Removed from an Apple Music playlist
+
+- **"B********"** by Rammstein
+  - Reason: Removed from an Apple Music playlist
+
+- **"Frühling in Paris"** by Rammstein
+  - Reason: Removed from an Apple Music playlist
+
+- **"Wiener Blut"** by Rammstein
+  - Reason: Removed from an Apple Music playlist
+
+- **"P***y"** by Rammstein
+  - Reason: Removed from an Apple Music playlist
+
+- **"Liebe ist für alle da"** by Rammstein
+  - Reason: Removed from an Apple Music playlist
+
+- **"Mehr"** by Rammstein
+  - Reason: Removed from an Apple Music playlist
+
+- **"Roter Sand"** by Rammstein
+  - Reason: Removed from an Apple Music playlist
+
+- **"Ghouldiggers"** by Ministry
+  - Reason: Removed from an Apple Music playlist
+
+- **"Double Tap"** by Ministry
+  - Reason: Removed from an Apple Music playlist
+
+- **"Freefall"** by Ministry
+  - Reason: Removed from an Apple Music playlist
+
+- **"Kleptocracy"** by Ministry
+  - Reason: Removed from an Apple Music playlist
+
+- **"United Forces"** by Ministry
+  - Reason: Removed from an Apple Music playlist
+
+- **"99 Percenters"** by Ministry
+  - Reason: Removed from an Apple Music playlist
+
+- **"Relapse"** by Ministry
+  - Reason: Removed from an Apple Music playlist
+
+- **"Weekend Warrior"** by Ministry
+  - Reason: Removed from an Apple Music playlist
+
+- **"Git up Get out 'n Vote"** by Ministry
+  - Reason: Removed from an Apple Music playlist
+
+- **"Bloodlust"** by Ministry
+  - Reason: Removed from an Apple Music playlist
+
+- **"Decentralization"** by Fear Factory
+  - Reason: Removed from an Apple Music playlist
+
+- **"Eradicator"** by Fear Factory
+  - Reason: Removed from an Apple Music playlist
+
+- **"Welcome to the Factory"** by Fear Factory
+  - Reason: Removed from an Apple Music playlist
+
+- **"Unsynthesizable"** by Fear Factory
+  - Reason: Removed from an Apple Music playlist
+
+- **"No Blood No Flesh"** by Fear Factory
+  - Reason: Removed from an Apple Music playlist
+
+- **"Synthetic Savior"** by Fear Factory
+  - Reason: Removed from an Apple Music playlist
+
+- **"Neural Infection Scanner"** by Fear Factory
+  - Reason: Removed from an Apple Music playlist
+
+- **"De-Extinction"** by Fear Factory
+  - Reason: Removed from an Apple Music playlist
+
+- **"Fragments"** by Fear Factory
+  - Reason: Removed from an Apple Music playlist
+
 ## Blocked Artists
 
 The following artists should **never** be added to any playlist (unless explicitly overridden):
