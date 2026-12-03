@@ -1681,7 +1681,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Untitled (2024 Remastered Version) [VIII]][0c9d571d70] | Coil | Born Again Pagans | 1994 |  |
 | [Gnomic Verses (2024 Remastered Version)][d432918aac] | Coil | Born Again Pagans | 1994 |  |
 | [Untitled (2024 Remastered Version) [IX]][2b863693c4] | Coil | Born Again Pagans | 1994 |  |
-| [Untitled (2024 Remastered Version) [X]][ec04ad687c] | Coil | Born Again Pagans | 1994 |  |
 | [Glisten 2 (2024 Remastered Version)][10c627671e] | Coil | Born Again Pagans | 1994 |  |
 | [Zwolf (2024 Remastered Version)][3122efe3bb] | Coil | Born Again Pagans | 1994 |  |
 | [Cutting][000b7c7808] | Consolidated | Business of Punishment | 1994 |  |
@@ -6405,7 +6404,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Purity (Instrumental)][96df18cdfe] | Fear Factory | Aggression Continuum (The Instrumentals) | 2021 |  |
 | [Fuel Injected Suicide Machine (Instrumental)][5070b25386] | Fear Factory | Aggression Continuum (The Instrumentals) | 2021 |  |
 | [Collapse (Instrumental)][a24eb23533] | Fear Factory | Aggression Continuum (The Instrumentals) | 2021 |  |
-| [Manufactured Hope (Instrumental)][8cbebb790f] | Fear Factory | Aggression Continuum (The Instrumentals) | 2021 |  |
 | [Cognitive Dissonance (Instrumental)][94a83b0b8b] | Fear Factory | Aggression Continuum (The Instrumentals) | 2021 |  |
 | [Monolith (Instrumental)][627fed9a33] | Fear Factory | Aggression Continuum (The Instrumentals) | 2021 |  |
 | [End of Line (Instrumental)][5a647382af] | Fear Factory | Aggression Continuum (The Instrumentals) | 2021 |  |
@@ -8727,7 +8725,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [0c9d571d70]: https://music.apple.com/us/song/untitled-2024-remastered-version-viii/1782573970
 [d432918aac]: https://music.apple.com/us/song/gnomic-verses-2024-remastered-version/1782573974
 [2b863693c4]: https://music.apple.com/us/song/untitled-2024-remastered-version-ix/1782573977
-[ec04ad687c]: https://music.apple.com/us/song/untitled-2024-remastered-version-x/1782573978
 [10c627671e]: https://music.apple.com/us/song/glisten-2-2024-remastered-version/1782574339
 [3122efe3bb]: https://music.apple.com/us/song/zwolf-2024-remastered-version/1782574342
 [000b7c7808]: https://music.apple.com/us/song/cutting/1443477181
@@ -13451,7 +13448,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [96df18cdfe]: https://music.apple.com/us/song/purity-instrumental/1582030249
 [5070b25386]: https://music.apple.com/us/song/fuel-injected-suicide-machine-instrumental/1582030254
 [a24eb23533]: https://music.apple.com/us/song/collapse-instrumental/1582030258
-[8cbebb790f]: https://music.apple.com/us/song/manufactured-hope-instrumental/1582030265
 [94a83b0b8b]: https://music.apple.com/us/song/cognitive-dissonance-instrumental/1582030733
 [627fed9a33]: https://music.apple.com/us/song/monolith-instrumental/1582030737
 [5a647382af]: https://music.apple.com/us/song/end-of-line-instrumental/1582031055

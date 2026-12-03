@@ -377,6 +377,12 @@ The following individual songs should **never** be added to any playlist (unless
 - **"Fragments"** by Fear Factory
   - Reason: Removed from an Apple Music playlist
 
+- **"Untitled (2024 Remastered Version) [X]"** by Coil
+  - Reason: Removed from an Apple Music playlist
+
+- **"Manufactured Hope (Instrumental)"** by Fear Factory
+  - Reason: Removed from an Apple Music playlist
+
 ## Blocked Artists
 
 The following artists should **never** be added to any playlist (unless explicitly overridden):
