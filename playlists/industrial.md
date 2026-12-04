@@ -44,7 +44,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Cars][30613a46bc] | Gary Numan | The Pleasure Principle | 1979 |  |
 | [Engineers][0482311d11] | Gary Numan | The Pleasure Principle | 1979 |  |
 | [Random][93406668e1] | Gary Numan | The Pleasure Principle | 1979 |  |
-| [Oceans][2030068189] | Gary Numan | The Pleasure Principle | 1979 |  |
 | [Asylum][01b8889651] | Gary Numan | The Pleasure Principle | 1979 |  |
 | [20 Jazz Funk Greats (Remastered)][39fb04dd45] | Throbbing Gristle | 20 Jazz Funk Greats | 1979 |  |
 | [Beachy Head (Remastered)][0b6f69739a] | Throbbing Gristle | 20 Jazz Funk Greats | 1979 |  |
@@ -7088,7 +7087,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [30613a46bc]: https://music.apple.com/us/song/cars/251652727
 [0482311d11]: https://music.apple.com/us/song/engineers/251652743
 [93406668e1]: https://music.apple.com/us/song/random/251652749
-[2030068189]: https://music.apple.com/us/song/oceans/251652758
 [01b8889651]: https://music.apple.com/us/song/asylum/251652768
 [39fb04dd45]: https://music.apple.com/us/song/20-jazz-funk-greats-remastered/1217968115
 [0b6f69739a]: https://music.apple.com/us/song/beachy-head-remastered/1217968116

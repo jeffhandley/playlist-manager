@@ -383,6 +383,9 @@ The following individual songs should **never** be added to any playlist (unless
 - **"Manufactured Hope (Instrumental)"** by Fear Factory
   - Reason: Removed from an Apple Music playlist
 
+- **"Oceans"** by Gary Numan
+  - Reason: Removed from an Apple Music playlist
+
 ## Blocked Artists
 
 The following artists should **never** be added to any playlist (unless explicitly overridden):
