@@ -99,7 +99,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Spread the Virus][816b9d6a85] | Cabaret Voltaire | Red Mecca | 1981 |  |
 | [A Touch of Evil (Reprise)][fea1e37b37] | Cabaret Voltaire | Red Mecca | 1981 |  |
 | [Stahlwerksymphonie, Ur-Werk][8c4b79cd07] | Die Krupps | Stahlwerksynfonie | 1981 |  |
-| [Stahlwerksinfonie A][636a267489] | Die Krupps | Stahlwerksynfonie | 1981 |  |
 | [Stahlwerksinfonie B][706b81f1e2] | Die Krupps | Stahlwerksynfonie | 1981 |  |
 | [The Fall of Because (2005 Digital Remaster)][3f8e609684] | Killing Joke | What’s THIS For…! | 1981 |  |
 | [Tension (2005 Digital Remaster)][1cab7c4082] | Killing Joke | What’s THIS For…! | 1981 |  |
@@ -7142,7 +7141,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [816b9d6a85]: https://music.apple.com/us/song/spread-the-virus/825450103
 [fea1e37b37]: https://music.apple.com/us/song/a-touch-of-evil-reprise/825450104
 [8c4b79cd07]: https://music.apple.com/us/song/stahlwerksymphonie-ur-werk/1839176673
-[636a267489]: https://music.apple.com/us/song/stahlwerksinfonie-a/1839176674
 [706b81f1e2]: https://music.apple.com/us/song/stahlwerksinfonie-b/1839176680
 [3f8e609684]: https://music.apple.com/us/song/the-fall-of-because-2005-digital-remaster/1698419644
 [1cab7c4082]: https://music.apple.com/us/song/tension-2005-digital-remaster/1698419647

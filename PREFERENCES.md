@@ -386,6 +386,9 @@ The following individual songs should **never** be added to any playlist (unless
 - **"Oceans"** by Gary Numan
   - Reason: Removed from an Apple Music playlist
 
+- **"Stahlwerksinfonie A"** by Die Krupps
+  - Reason: Removed from an Apple Music playlist
+
 ## Blocked Artists
 
 The following artists should **never** be added to any playlist (unless explicitly overridden):
