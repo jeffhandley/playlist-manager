@@ -389,6 +389,12 @@ The following individual songs should **never** be added to any playlist (unless
 - **"Stahlwerksinfonie A"** by Die Krupps
   - Reason: Removed from an Apple Music playlist
 
+- **"Italia"** by Laibach
+  - Reason: Removed from an Apple Music playlist
+
+- **"Nippon"** by Laibach
+  - Reason: Removed from an Apple Music playlist
+
 ## Blocked Artists
 
 The following artists should **never** be added to any playlist (unless explicitly overridden):

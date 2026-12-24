@@ -4187,12 +4187,10 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Anglia][678c72ac1f] | Laibach | Volk | 2006 |  |
 | [Rossiya][b98c328404] | Laibach | Volk | 2006 |  |
 | [Francia][67b9b4cbdb] | Laibach | Volk | 2006 |  |
-| [Italia][a4c8af84f2] | Laibach | Volk | 2006 |  |
 | [Espana][75066d5a5b] | Laibach | Volk | 2006 |  |
 | [Yisra'el][712fe552b5] | Laibach | Volk | 2006 |  |
 | [Turkiye][08ca9778b2] | Laibach | Volk | 2006 |  |
 | [Zhonghua][a0d02d49e6] | Laibach | Volk | 2006 |  |
-| [Nippon][decc475e9c] | Laibach | Volk | 2006 |  |
 | [Slovania][e930ed8783] | Laibach | Volk | 2006 |  |
 | [Vaticanae][d03ff1c39f] | Laibach | Volk | 2006 |  |
 | [Nsk][1c4cce0409] | Laibach | Volk | 2006 |  |
@@ -11229,12 +11227,10 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [678c72ac1f]: https://music.apple.com/us/song/anglia/827858213
 [b98c328404]: https://music.apple.com/us/song/rossiya/827858214
 [67b9b4cbdb]: https://music.apple.com/us/song/francia/827858218
-[a4c8af84f2]: https://music.apple.com/us/song/italia/827858219
 [75066d5a5b]: https://music.apple.com/us/song/espana/827858221
 [712fe552b5]: https://music.apple.com/us/song/yisrael/827858222
 [08ca9778b2]: https://music.apple.com/us/song/turkiye/827858223
 [a0d02d49e6]: https://music.apple.com/us/song/zhonghua/827858224
-[decc475e9c]: https://music.apple.com/us/song/nippon/827858225
 [e930ed8783]: https://music.apple.com/us/song/slovania/827858226
 [d03ff1c39f]: https://music.apple.com/us/song/vaticanae/827858227
 [1c4cce0409]: https://music.apple.com/us/song/nsk/827858229
