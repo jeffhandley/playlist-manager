@@ -1,5 +1,4 @@
 # Industrial
-
 Industrial and industrial-adjacent studio recordings, EPs, and standalone singles, organized chronologically by release.
 
 ## Playlist Instructions
@@ -19,7 +18,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 
 | Song | Artist | Album | Year | Note |
 |---|---|---|---|---|
-| [Industrial Introduction (Remastered)][24ee97729a] | Throbbing Gristle | The Second Annual Report | 1977 | |
 | [Maggot Death (Studio Recording) [Remastered]][5905409690] | Throbbing Gristle | The Second Annual Report | 1977 | |
 | [After Cease To Exist Soundtrack (The Original Soundtrack) [Remastered]][f073df53c0] | Throbbing Gristle | The Second Annual Report | 1977 | |
 | [Kirlian Photograph][58d72d7ba8] | Cabaret Voltaire | Mix-Up | 1979 | |
@@ -33,7 +31,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Nag, Nag, Nag][0a6d44b7ef] | Cabaret Voltaire | Nag Nag Nag | 1979 | |
 | [Nag Nag Nag (Tiga & Zyntherius Radio Version)][f82a408fa1] | Cabaret Voltaire | Nag Nag Nag | 1979 | |
 | [Nag Nag Nag (Tiga & Zyntherius Full Version)][542e679d41] | Cabaret Voltaire | Nag Nag Nag | 1979 | |
-| [Airlane][b0bdd66d5d] | Gary Numan | The Pleasure Principle | 1979 | |
 | [Metal][92e072dfc1] | Gary Numan | The Pleasure Principle | 1979 | |
 | [Complex][b023e1f4a9] | Gary Numan | The Pleasure Principle | 1979 | |
 | [Films][9c43eb2936] | Gary Numan | The Pleasure Principle | 1979 | |
@@ -43,9 +40,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Conversation][972fff77ee] | Gary Numan | The Pleasure Principle | 1979 | |
 | [Cars][30613a46bc] | Gary Numan | The Pleasure Principle | 1979 | |
 | [Engineers][0482311d11] | Gary Numan | The Pleasure Principle | 1979 | |
-| [Random][93406668e1] | Gary Numan | The Pleasure Principle | 1979 | |
-| [Oceans][2030068189] | Gary Numan | The Pleasure Principle | 1979 | |
-| [Asylum][01b8889651] | Gary Numan | The Pleasure Principle | 1979 | |
 | [20 Jazz Funk Greats (Remastered)][39fb04dd45] | Throbbing Gristle | 20 Jazz Funk Greats | 1979 | |
 | [Beachy Head (Remastered)][0b6f69739a] | Throbbing Gristle | 20 Jazz Funk Greats | 1979 | |
 | [Still Walking (Remastered)][58dcadca77] | Throbbing Gristle | 20 Jazz Funk Greats | 1979 | |
@@ -62,7 +56,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Western Mantra][172dcdb6da] | Cabaret Voltaire | Three Mantras | 1980 | |
 | [Easten Mantra][2716f4e9bd] | Cabaret Voltaire | Three Mantras | 1980 | |
 | [We Are Glass][e1a1c248cf] | Gary Numan | We Are Glass | 1980 | |
-| [Trois Gymnopedies (First Movement)][1c0f565502] | Gary Numan | We Are Glass | 1980 | |
 | [I Die: You Die][96b3ea7619] | Gary Numan | I Die: You Die | 1980 | |
 | [Down in the Park (Piano Version)][d33db74b8b] | Gary Numan | I Die: You Die | 1980 | |
 | [This Wreckage][52e450f12b] | Gary Numan | Telekon | 1980 | |
@@ -178,8 +171,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Labo (Underviewer)][02b2904644] | Front 242 | Geography | 1982 | |
 | [I Remember (Underviewer)][dce80c6244] | Front 242 | Geography | 1982 | |
 | [Trouble (Underviewer)][9077aaf7b6] | Front 242 | Geography | 1982 | |
-| [U-Men (Instrumental)][a8418256bd] | Front 242 | Geography | 1982 | |
-| [Kampfbereit (Instrumental)][c35d65e4d7] | Front 242 | Geography | 1982 | |
 | [In November][66350ad104] | Front 242 | Geography | 1982 | |
 | [Controversy Between (Aerial Version)][0f5971fd60] | Front 242 | Geography | 1982 | |
 | [Sample D. (Aerial Version)][a512a6e4f4] | Front 242 | Geography | 1982 | |
@@ -233,7 +224,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Bridge? What Bridge?][64ad3ad975] | Gary Numan | I, Assassin | 1982 | |
 | [Communicate (ZYX Edit Remastered 2023)][2e19eef0da] | Kirlian Camera | Communicate | 1983 | |
 | [Communicate][63353922ff] | Kirlian Camera | Communicate | 1983 | |
-| [Communicate (Instrumental)][c185577e47] | Kirlian Camera | Communicate | 1983 | |
 | [Communicate (Vanzetti & Sacco DJ Cut)][83861b1bb4] | Kirlian Camera | Communicate | 1983 | |
 | [Controversy Between][d26748ac00] | Front 242 | Endless Riddance | 1983 | |
 | [Sample D][3420451b0d] | Front 242 | Endless Riddance | 1983 | |
@@ -331,7 +321,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Tainted Love][90a0205210] | Coil | Scatology | 1984 | |
 | [The Wheel][1c0d4a70b0] | Coil | Scatology | 1984 | |
 | [Edges (Dance Version)][ea4e3e4c5a] | Kirlian Camera | Edges | 1984 | |
-| [Edges (Instrumental Dub Version)][84cea800be] | Kirlian Camera | Edges | 1984 | |
 | [Fix Me Up][c674ad5126] | KMFDM | Opium | 1984 | |
 | [Splatter][6754706ded] | KMFDM | Opium | 1984 | |
 | [The Smell][0bd1bb0a29] | KMFDM | Opium | 1984 | |
@@ -417,7 +406,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Funkahdafi (Remastered)][de92c97a1f] | Front 242 | Politics of Pressure | 1985 | |
 | [No Shuffle V2 (Remastered)][d80ee7a568] | Front 242 | Politics of Pressure | 1985 | |
 | [Blue Room][1d7c008eb0] | Kirlian Camera | Blue Room | 1985 | |
-| [Blue Room (Instrumental)][d3dbd0574d] | Kirlian Camera | Blue Room | 1985 | |
 | [Call Me][2bf3be694f] | Kirlian Camera | Blue Room | 1985 | |
 | [Assimilate][bdc1c33fdf] | Skinny Puppy | Bites | 1985 | |
 | [Blood On the Wall][949d23036e] | Skinny Puppy | Bites | 1985 | |
@@ -625,7 +613,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Let Your Body Learn][7c9359df06] | Nitzer Ebb | That Total Age | 1987 | |
 | [Let Beauty Loose][61ae44566e] | Nitzer Ebb | That Total Age | 1987 | |
 | [Into the Large Air][e151a703e8] | Nitzer Ebb | That Total Age | 1987 | |
-| [Murderous (Instrumental)][32c46ee750] | Nitzer Ebb | That Total Age | 1987 | |
 | [First Aid][a94742be19] | Skinny Puppy | Cleanse Fold and Manipulate | 1987 | |
 | [Addiction][85c9370a38] | Skinny Puppy | Cleanse Fold and Manipulate | 1987 | |
 | [Shadow Cast][68447c87b6] | Skinny Puppy | Cleanse Fold and Manipulate | 1987 | |
@@ -740,7 +727,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [May Day][4701d9496e] | Killing Joke | Outside the Gate | 1988 | |
 | [My Love of This Land (Early Version)][e16a9064cf] | Killing Joke | Outside the Gate | 1988 | |
 | [Obsession (Early Version)][b0932d2485] | Killing Joke | Outside the Gate | 1988 | |
-| [Unto the Ends of the Earth (Instrumental)][97f00ce035] | Killing Joke | Outside the Gate | 1988 | |
 | [Jihad (2007 Digital Remaster)][f15a2f78c9] | Killing Joke | Outside the Gate | 1988 | |
 | [Stay One Jump Ahead (Dub)][1fe47dcbc6] | Killing Joke | Outside the Gate | 1988 | |
 | [Stigmata][96a91cd90f] | Ministry | The Land of Rape and Honey | 1988 | |
@@ -1134,7 +1120,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Western Land][1539040aa7] | Cabaret Voltaire | Body and Soul | 1991 | |
 | [Don't Walk Away][92df2949f4] | Cabaret Voltaire | Body and Soul | 1991 | |
 | [Alien Nation Funk][d6c4764fb6] | Cabaret Voltaire | Body and Soul | 1991 | |
-| [(Interval 1) [Instrumental]][c1ed9db452] | Gary Numan | Outland | 1991 | |
 | [Soul Protection][ddb4d46447] | Gary Numan | Outland | 1991 | |
 | [Confession][bfda559e7a] | Gary Numan | Outland | 1991 | |
 | [My World Storm][e51979fee3] | Gary Numan | Outland | 1991 | |
@@ -1142,9 +1127,7 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Dark Sunday][8065547f61] | Gary Numan | Outland | 1991 | |
 | [Outland][4bffb81797] | Gary Numan | Outland | 1991 | |
 | [Heart][80067e7495] | Gary Numan | Outland | 1991 | |
-| [(Interval 2) [Instrumental]][2f9729cb20] | Gary Numan | Outland | 1991 | |
 | [From Russia Infected][f095f4da3c] | Gary Numan | Outland | 1991 | |
-| [(Interval 3) [Instrumental]][9b0c7feb18] | Gary Numan | Outland | 1991 | |
 | [Devotion][0c0d168adb] | Gary Numan | Outland | 1991 | |
 | [Whisper][148a5cb6cf] | Gary Numan | Outland | 1991 | |
 | [Zero][3d1ff3c13a] | Consolidated | Friendly Fa$cism | 1991 | |
@@ -1929,7 +1912,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [God][408772d4aa] | :Wumpscut: | Preferential Legacy | 1995 | |
 | [Red Water][a4d7552af4] | :Wumpscut: | Preferential Legacy | 1995 | |
 | [Crang March][aeb1c1c6fa] | :Wumpscut: | Preferential Legacy | 1995 | |
-| [Hang Him Higher (Instrumental)][9d7e4ec1c2] | :Wumpscut: | Preferential Legacy | 1995 | |
 | [C. B. T.][b19f22f6cb] | :Wumpscut: | Preferential Legacy | 1995 | |
 | [Against Decay][a48dfd94cc] | :Wumpscut: | Preferential Legacy | 1995 | |
 | [Dried Blood of Gomorrha (Extended)][fdfdbc0db9] | :Wumpscut: | Preferential Legacy | 1995 | |
@@ -2106,7 +2088,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Paralyzed][29ad09a5e8] | Front Line Assembly | Hard Wired | 1995 | |
 | [Re-Birth][e6a57dbd2f] | Front Line Assembly | Hard Wired | 1995 | |
 | [Circuitry][6ae3eef4d3] | Front Line Assembly | Hard Wired | 1995 | |
-| [Mortal (Instrumental)][9a0fae4862] | Front Line Assembly | Hard Wired | 1995 | |
 | [Modus Operandi][7f1648e70a] | Front Line Assembly | Hard Wired | 1995 | |
 | [Transparent Species][bf14da776d] | Front Line Assembly | Hard Wired | 1995 | |
 | [Barcode][5b119ced95] | Front Line Assembly | Hard Wired | 1995 | |
@@ -2225,8 +2206,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Plasticity][4f3b58ccfd] | Front Line Assembly | Plasticity | 1996 | |
 | [Replicant][eba542c36f] | Front Line Assembly | Plasticity | 1996 | |
 | [Guilty (Album Version)][03dd645446] | Gravity Kills | Guilty | 1996 | |
-| [Guilty (Mosimann Instrumental)][227a2dec74] | Gravity Kills | Guilty | 1996 | |
-| [Guilty (Juno Reactor Instrumental)][6468b1785e] | Gravity Kills | Guilty | 1996 | |
 | [Savage Freedom][0a870712e1] | Killing Joke | Democracy | 1996 | |
 | [Democracy][f52706e18f] | Killing Joke | Democracy | 1996 | |
 | [Prozac People][b219b4dfb0] | Killing Joke | Democracy | 1996 | |
@@ -2448,7 +2427,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [The Keeper of the Margarita][be13304eb0] | Pig | Prime Evil | 1997 | |
 | [Engel (Single Version)][35d12b77fa] | Rammstein | Engel | 1997 | |
 | [Rammstein (Eskimos & Egypt Radio Edit)][6a761b43a1] | Rammstein | Engel | 1997 | |
-| [Rammstein (Eskimos & Egypt Instrumental Edit)][038d8a4be7] | Rammstein | Engel | 1997 | |
 | [Moving Beyond][f5b9f88a54] | Die Krupps | Paradise Now | 1997 | |
 | [The Gods Of Void][42c2daf810] | Die Krupps | Paradise Now | 1997 | |
 | [Paradise Now][a69e9f0778] | Die Krupps | Paradise Now | 1997 | |
@@ -3152,7 +3130,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Kathy's Song (C-64 Version)][975ec542aa] | Apoptygma Berzerk | Kathy’s Song (Come Lie Next to Me) | 2000 | |
 | [Asche Zu Asche (Studio Version)][58833642fe] | Rammstein | Asche zu Asche | 2001 | |
 | [Sonne (Single Version)][d2b3f79786] | Rammstein | Sonne | 2001 | |
-| [Sonne (Instrumental)][c13a665c32] | Rammstein | Sonne | 2001 | |
 | [Naked][3a145cc53e] | Assemblage 23 | Failure | 2001 | |
 | [I Am the Rain][7863df3d9d] | Assemblage 23 | Failure | 2001 | |
 | [House on Fire][c6de4d42b9] | Assemblage 23 | Failure | 2001 | |
@@ -3920,7 +3897,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Coward][dce4ae9fb5] | Aesthetic Perfection | Close to Human | 2005 | |
 | [Reset][4e9a6004d2] | Aesthetic Perfection | Close to Human | 2005 | |
 | [Blondi (Vocal)][463a10da76] | :Wumpscut: | Blondi | 2005 | |
-| [Blondi (Instrumental)][4cf046e7f6] | :Wumpscut: | Blondi | 2005 | |
 | [Maiden][98a4b4ca93] | :Wumpscut: | Evoke | 2005 | |
 | [Churist Churist][5a468e9180] | :Wumpscut: | Evoke | 2005 | |
 | [Don't Go][e546ae5f9d] | :Wumpscut: | Evoke | 2005 | |
@@ -5037,7 +5013,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Gib mir deine Augen][7621c00a25] | Rammstein | Mein Herz brennt | 2012 | |
 | [Mein Herz brennt (Video Edit)][996214e054] | Rammstein | Mein Herz brennt | 2012 | |
 | [Mein Herz brennt (Boys Noize RMX)][7fee7ddc14] | Rammstein | Mein Herz brennt | 2012 | |
-| [Mein Herz brennt (Piano Instrumental)][5254a3411b] | Rammstein | Mein Herz brennt | 2012 | |
 | [Ghouldiggers][bafe35a6ea] | Ministry | Relapse | 2012 | |
 | [Double Tap][7a504eb3d4] | Ministry | Relapse | 2012 | |
 | [Freefall][66ea896fba] | Ministry | Relapse | 2012 | |
@@ -5112,7 +5087,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [I (Heart) You][4e1be14b38] | KMFDM | Amnesia | 2012 | |
 | [Immortal (Single Edit)][7fa356d4eb] | Kirlian Camera | Immortal | 2012 | |
 | [Bros in Nwo][511da4f249] | Kirlian Camera | Immortal | 2012 | |
-| [1982 (Instrumental)][84cb03fe29] | Kirlian Camera | Immortal | 2012 | |
 | [Sitchin - A (Immortal Hybrids)][e2e5c21080] | Kirlian Camera | Immortal | 2012 | |
 | [Sitchin - B (Immortal Hybrids)][e4caaf9328] | Kirlian Camera | Immortal | 2012 | |
 | [The Industrialist][de3d356b22] | Fear Factory | The Industrialist | 2012 | |
@@ -5772,7 +5746,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Schiz(O)Topia][a5bac0d2fe] | Suicide Commando | Forest of the Impaled | 2017 | |
 | [We Are Transitory][e95a259f95] | Suicide Commando | Forest of the Impaled | 2017 | |
 | [The Devil (Cold Therapy Cover) [Cold Therapy Cover]][195fc4be79] | Suicide Commando | The Devil - EP | 2017 | |
-| [The Devil (Instrumental) [Instrumental]][12ef9f4f81] | Suicide Commando | The Devil - EP | 2017 | |
 | [The Devil (Sektor O Cover) [Sektor O Cover]][36e1b5a4a3] | Suicide Commando | The Devil - EP | 2017 | |
 | [The Devil (1991 Version) [1991 Version]][3f012383f9] | Suicide Commando | The Devil - EP | 2017 | |
 | [However It May End][1e7ce83a90] | Prong | Zero Days | 2017 | |
@@ -6412,16 +6385,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [American Psycho][7cc0b83115] | Aesthetic Perfection | American Psycho | 2021 | |
 | [Juke Joint Jezebel 2021][fc6d2cd919] | KMFDM | Juke Joint Jezebel 2021 | 2021 | |
 | [Betrayer][7570987189] | Aesthetic Perfection | Betrayer | 2021 | |
-| [Recode (Instrumental)][818e6cca30] | Fear Factory | Aggression Continuum (The Instrumentals) | 2021 | |
-| [Disruptor (Instrumental)][84412c8f64] | Fear Factory | Aggression Continuum (The Instrumentals) | 2021 | |
-| [Aggression Continuum (Instrumental)][69bb1b642a] | Fear Factory | Aggression Continuum (The Instrumentals) | 2021 | |
-| [Purity (Instrumental)][96df18cdfe] | Fear Factory | Aggression Continuum (The Instrumentals) | 2021 | |
-| [Fuel Injected Suicide Machine (Instrumental)][5070b25386] | Fear Factory | Aggression Continuum (The Instrumentals) | 2021 | |
-| [Collapse (Instrumental)][a24eb23533] | Fear Factory | Aggression Continuum (The Instrumentals) | 2021 | |
-| [Manufactured Hope (Instrumental)][8cbebb790f] | Fear Factory | Aggression Continuum (The Instrumentals) | 2021 | |
-| [Cognitive Dissonance (Instrumental)][94a83b0b8b] | Fear Factory | Aggression Continuum (The Instrumentals) | 2021 | |
-| [Monolith (Instrumental)][627fed9a33] | Fear Factory | Aggression Continuum (The Instrumentals) | 2021 | |
-| [End of Line (Instrumental)][5a647382af] | Fear Factory | Aggression Continuum (The Instrumentals) | 2021 | |
 | [Bark at the Moon][36077908cf] | Aesthetic Perfection | Bark at the Moon | 2021 | |
 | [Alert Level][8efb98018a] | Ministry | Moral Hygiene | 2021 | |
 | [Good Trouble][38482c5830] | Ministry | Moral Hygiene | 2021 | |
@@ -6472,10 +6435,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Scared Half to Death][78963e98cc] | :Wumpscut: | For Those About to Starve | 2022 | |
 | [Kühlwalda][c6cc08276d] | :Wumpscut: | For Those About to Starve | 2022 | |
 | [Nullum Crimen Sine Lege][029cb3c32b] | :Wumpscut: | For Those About to Starve | 2022 | |
-| [Justin Kohlenklau (Instrumental)][8b4318e972] | :Wumpscut: | For Those About to Starve | 2022 | |
-| [Scared Half to Death (Instrumental)][aee7535bfd] | :Wumpscut: | For Those About to Starve | 2022 | |
-| [Kühlwalda (Instrumental)][ce2b5a8887] | :Wumpscut: | For Those About to Starve | 2022 | |
-| [Nullum Crimen Sine Lege (Instrumental)][b7ebab3830] | :Wumpscut: | For Those About to Starve | 2022 | |
 | [Baptise Bless & Bleed][4cc69d4bd5] | Pig | Baptise Bless & Bleed | 2022 | |
 | [Speak of Sin][231997f557] | Pig | Baptise Bless & Bleed | 2022 | |
 | [Tarantula][ebdbd62c48] | Pig | Baptise Bless & Bleed | 2022 | |
@@ -6544,10 +6503,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Giftkeks][e7fef181be] | :Wumpscut: | Giftkeks | 2023 | |
 | [Draw Your Terminal Breath][8a4d192dee] | :Wumpscut: | Giftkeks | 2023 | |
 | [Du Hast Kein Herz][f90a40ada9] | :Wumpscut: | Giftkeks | 2023 | |
-| [Silent Running (Instrumental)][e75439b7a5] | :Wumpscut: | Giftkeks | 2023 | |
-| [Giftkeks (Instrumental)][8ea53a2b8d] | :Wumpscut: | Giftkeks | 2023 | |
-| [Draw Your Terminal Breath (Instrumental)][784952524b] | :Wumpscut: | Giftkeks | 2023 | |
-| [Du Hast Kein Herz (Instrumental)][4fc2f73f1d] | :Wumpscut: | Giftkeks | 2023 | |
 | [Wait (Single Edit)][9a8b5c14d5] | VNV Nation | Wait | 2023 | |
 | [Wait (Extended)][d6044aded8] | VNV Nation | Wait | 2023 | |
 | [Electric Sun][952d6a9aae] | VNV Nation | Electric Sun | 2023 | |
@@ -6689,18 +6644,10 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Schlossgheist][a67cff952d] | :Wumpscut: | Schlossgheist | 2024 | |
 | [Killing a Spider][f057a13988] | :Wumpscut: | Schlossgheist | 2024 | |
 | [The Steifel][867966c2d9] | :Wumpscut: | Schlossgheist | 2024 | |
-| [Tanz Den Tod (Instrumental)][93340882bc] | :Wumpscut: | Schlossgheist | 2024 | |
-| [Schlossgheist (Instrumental)][f785c11022] | :Wumpscut: | Schlossgheist | 2024 | |
-| [Killing a Spider (Instrumental)][ed48e5b86e] | :Wumpscut: | Schlossgheist | 2024 | |
-| [The Steifel (Instrumental)][2c47c9743c] | :Wumpscut: | Schlossgheist | 2024 | |
 | [The Demon Uterus][1b2c036fb8] | :Wumpscut: | Chew Chew Chew | 2024 | |
 | [Chew Chew Chew (RKO Edit)][b84ac9220c] | :Wumpscut: | Chew Chew Chew | 2024 | |
 | [Chamber Hunter][af0bcb335d] | :Wumpscut: | Chew Chew Chew | 2024 | |
 | [Measure Of Hope][6c57e93d57] | :Wumpscut: | Chew Chew Chew | 2024 | |
-| [The Demon Uterus (Instrumental)][7f0f820962] | :Wumpscut: | Chew Chew Chew | 2024 | |
-| [Chew Chew Chew (Instrumental)][7a62510754] | :Wumpscut: | Chew Chew Chew | 2024 | |
-| [Chamber Hunter (Instrumental)][47c7dbecf4] | :Wumpscut: | Chew Chew Chew | 2024 | |
-| [Measure Of Hope (Instrumental)][38ae66fe56] | :Wumpscut: | Chew Chew Chew | 2024 | |
 | [Wie lange noch?][7f4879f855] | Einstürzende Neubauten | Rampen (APM: Alien Pop Music) | 2024 | |
 | [Ist Ist][946a45105a] | Einstürzende Neubauten | Rampen (APM: Alien Pop Music) | 2024 | |
 | [Pestalozzi][cfa2b4ee3c] | Einstürzende Neubauten | Rampen (APM: Alien Pop Music) | 2024 | |
@@ -6901,7 +6848,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Down Here][0ec9c18abf] | 16volt | More of Less | 2025 | |
 | [On Collision Course][4f60544a48] | Die Krupps | On Collision Course | 2025 | |
 | [Siren Song (Rework)][03582ff583] | Orgy | Siren Song (rework) | 2025 | |
-| [Siren Song (Rework Instrumental)][9240cfc074] | Orgy | Siren Song (rework) | 2025 | |
 | [Meadowlark][2fa5ac4f0b] | Author & Punisher | Nocturnal Birding | 2025 | |
 | [Titanis (feat. KUNTARI)][abb16403aa] | Author & Punisher | Nocturnal Birding | 2025 | |
 | [Mute Swan (feat. Megan Osztrosits)][9e021f8b4f] | Author & Punisher | Nocturnal Birding | 2025 | |
@@ -6956,10 +6902,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [Death Sprouts][be427871f6] | :Wumpscut: | Zuckerpuppe | 2026 | |
 | [The Beastly Hun][463b479e35] | :Wumpscut: | Zuckerpuppe | 2026 | |
 | [On The Battlefield][9efb55025d] | :Wumpscut: | Zuckerpuppe | 2026 | |
-| [Zerebral Date (Instrumental)][c435351d13] | :Wumpscut: | Zuckerpuppe | 2026 | |
-| [Death Sprouts (Instrumental)][fb04395094] | :Wumpscut: | Zuckerpuppe | 2026 | |
-| [The Beastly Hun (Instrumental)][c3865748f2] | :Wumpscut: | Zuckerpuppe | 2026 | |
-| [On The Battlefield (Instrumental)][431b512faa] | :Wumpscut: | Zuckerpuppe | 2026 | |
 | [Intro (Nine Inch Noize Version)][ae343cfc79] | Nine Inch Nails | Nine Inch Noize | 2026 | |
 | [Vessel (Nine Inch Noize Version)][7f2b912f20] | Nine Inch Nails | Nine Inch Noize | 2026 | |
 | [She’s Gone Away (Nine Inch Noize Version)][e497822741] | Nine Inch Nails | Nine Inch Noize | 2026 | |
@@ -7087,7 +7029,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 | [De-Extinction][ddc3e822de] | Fear Factory | Roboticist | 2027 | |
 | [Fragments][bc27eb8ba6] | Fear Factory | Roboticist | 2027 | |
 
-[24ee97729a]: https://music.apple.com/us/song/industrial-introduction-remastered/1217631937
 [5905409690]: https://music.apple.com/us/song/maggot-death-studio-recording-remastered/1217632031
 [f073df53c0]: https://music.apple.com/us/song/after-cease-to-exist-soundtrack-the-original/1217632035
 [58d72d7ba8]: https://music.apple.com/us/song/kirlian-photograph/825379804
@@ -7101,7 +7042,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [0a6d44b7ef]: https://music.apple.com/us/song/nag-nag-nag/825378009
 [f82a408fa1]: https://music.apple.com/us/song/nag-nag-nag-tiga-zyntherius-radio-version/825378010
 [542e679d41]: https://music.apple.com/us/song/nag-nag-nag-tiga-zyntherius-full-version/825378013
-[b0bdd66d5d]: https://music.apple.com/us/song/airlane/251652524
 [92e072dfc1]: https://music.apple.com/us/song/metal/251652538
 [b023e1f4a9]: https://music.apple.com/us/song/complex/251652545
 [9c43eb2936]: https://music.apple.com/us/song/films/251652556
@@ -7111,9 +7051,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [972fff77ee]: https://music.apple.com/us/song/conversation/251652609
 [30613a46bc]: https://music.apple.com/us/song/cars/251652727
 [0482311d11]: https://music.apple.com/us/song/engineers/251652743
-[93406668e1]: https://music.apple.com/us/song/random/251652749
-[2030068189]: https://music.apple.com/us/song/oceans/251652758
-[01b8889651]: https://music.apple.com/us/song/asylum/251652768
 [39fb04dd45]: https://music.apple.com/us/song/20-jazz-funk-greats-remastered/1217968115
 [0b6f69739a]: https://music.apple.com/us/song/beachy-head-remastered/1217968116
 [58dcadca77]: https://music.apple.com/us/song/still-walking-remastered/1217968117
@@ -7130,7 +7067,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [172dcdb6da]: https://music.apple.com/us/song/western-mantra/966516277
 [2716f4e9bd]: https://music.apple.com/us/song/easten-mantra/966516278
 [e1a1c248cf]: https://music.apple.com/us/song/we-are-glass/1501618278
-[1c0f565502]: https://music.apple.com/us/song/trois-gymnopedies-first-movement/1501618281
 [96b3ea7619]: https://music.apple.com/us/song/i-die-you-die/1501618356
 [d33db74b8b]: https://music.apple.com/us/song/down-in-the-park-piano-version/1501618362
 [52e450f12b]: https://music.apple.com/us/song/this-wreckage/1843953841
@@ -7246,8 +7182,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [02b2904644]: https://music.apple.com/us/song/labo-underviewer/211400126
 [dce80c6244]: https://music.apple.com/us/song/i-remember-underviewer/211400264
 [9077aaf7b6]: https://music.apple.com/us/song/trouble-underviewer/211400300
-[a8418256bd]: https://music.apple.com/us/song/u-men-instrumental/211400336
-[c35d65e4d7]: https://music.apple.com/us/song/kampfbereit-instrumental/211400414
 [66350ad104]: https://music.apple.com/us/song/in-november/211400688
 [0f5971fd60]: https://music.apple.com/us/song/controversy-between-aerial-version/211401015
 [a512a6e4f4]: https://music.apple.com/us/song/sample-d-aerial-version/211401167
@@ -7301,7 +7235,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [64ad3ad975]: https://music.apple.com/us/song/bridge-what-bridge/251629062
 [2e19eef0da]: https://music.apple.com/us/song/communicate-zyx-edit-remastered-2023/1678091468
 [63353922ff]: https://music.apple.com/us/song/communicate/1678091470
-[c185577e47]: https://music.apple.com/us/song/communicate-instrumental/1678091471
 [83861b1bb4]: https://music.apple.com/us/song/communicate-vanzetti-sacco-dj-cut/1678091473
 [d26748ac00]: https://music.apple.com/us/song/controversy-between/1736488721
 [3420451b0d]: https://music.apple.com/us/song/sample-d/1736488724
@@ -7399,7 +7332,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [90a0205210]: https://music.apple.com/us/song/tainted-love/1545809282
 [1c0d4a70b0]: https://music.apple.com/us/song/the-wheel/1545809283
 [ea4e3e4c5a]: https://music.apple.com/us/song/edges-dance-version/1763293829
-[84cea800be]: https://music.apple.com/us/song/edges-instrumental-dub-version/1763293845
 [c674ad5126]: https://music.apple.com/us/song/fix-me-up/691017872
 [6754706ded]: https://music.apple.com/us/song/splatter/691017878
 [0bd1bb0a29]: https://music.apple.com/us/song/the-smell/691017879
@@ -7485,7 +7417,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [de92c97a1f]: https://music.apple.com/us/song/funkahdafi-remastered/1180627828
 [d80ee7a568]: https://music.apple.com/us/song/no-shuffle-v2-remastered/1180627909
 [1d7c008eb0]: https://music.apple.com/us/song/blue-room/1763294774
-[d3dbd0574d]: https://music.apple.com/us/song/blue-room-instrumental/1763295021
 [2bf3be694f]: https://music.apple.com/us/song/call-me/1763295028
 [bdc1c33fdf]: https://music.apple.com/us/song/assimilate/306559424
 [949d23036e]: https://music.apple.com/us/song/blood-on-the-wall/306559426
@@ -7693,7 +7624,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [7c9359df06]: https://music.apple.com/us/song/let-your-body-learn/1444130139
 [61ae44566e]: https://music.apple.com/us/song/let-beauty-loose/1444130276
 [e151a703e8]: https://music.apple.com/us/song/into-the-large-air/1444130287
-[32c46ee750]: https://music.apple.com/us/song/murderous-instrumental/1444130373
 [a94742be19]: https://music.apple.com/us/song/first-aid/306560182
 [85c9370a38]: https://music.apple.com/us/song/addiction/306560183
 [68447c87b6]: https://music.apple.com/us/song/shadow-cast/306560184
@@ -7808,7 +7738,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [4701d9496e]: https://music.apple.com/us/song/may-day/1698415355
 [e16a9064cf]: https://music.apple.com/us/song/my-love-of-this-land-early-version/1698415624
 [b0932d2485]: https://music.apple.com/us/song/obsession-early-version/1698415635
-[97f00ce035]: https://music.apple.com/us/song/unto-the-ends-of-the-earth-instrumental/1698415803
 [f15a2f78c9]: https://music.apple.com/us/song/jihad-2007-digital-remaster/1698415811
 [1fe47dcbc6]: https://music.apple.com/us/song/stay-one-jump-ahead-dub/1698416195
 [96a91cd90f]: https://music.apple.com/us/song/stigmata/59390360
@@ -8202,7 +8131,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [1539040aa7]: https://music.apple.com/us/song/western-land/120999480
 [92df2949f4]: https://music.apple.com/us/song/dont-walk-away/120999497
 [d6c4764fb6]: https://music.apple.com/us/song/alien-nation-funk/120999541
-[c1ed9db452]: https://music.apple.com/us/song/interval-1-instrumental/716019960
 [ddb4d46447]: https://music.apple.com/us/song/soul-protection/716019984
 [bfda559e7a]: https://music.apple.com/us/song/confession/716020035
 [e51979fee3]: https://music.apple.com/us/song/my-world-storm/716020097
@@ -8210,9 +8138,7 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [8065547f61]: https://music.apple.com/us/song/dark-sunday/716020134
 [4bffb81797]: https://music.apple.com/us/song/outland/716020274
 [80067e7495]: https://music.apple.com/us/song/heart/716020326
-[2f9729cb20]: https://music.apple.com/us/song/interval-2-instrumental/716020362
 [f095f4da3c]: https://music.apple.com/us/song/from-russia-infected/716020371
-[9b0c7feb18]: https://music.apple.com/us/song/interval-3-instrumental/716020411
 [0c0d168adb]: https://music.apple.com/us/song/devotion/716020438
 [148a5cb6cf]: https://music.apple.com/us/song/whisper/716020464
 [3d1ff3c13a]: https://music.apple.com/us/song/zero/92100560
@@ -8997,7 +8923,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [408772d4aa]: https://music.apple.com/us/song/god/1719307667
 [a4d7552af4]: https://music.apple.com/us/song/red-water/1719307668
 [aeb1c1c6fa]: https://music.apple.com/us/song/crang-march/1719307669
-[9d7e4ec1c2]: https://music.apple.com/us/song/hang-him-higher-instrumental/1719307670
 [b19f22f6cb]: https://music.apple.com/us/song/c-b-t/1719307671
 [a48dfd94cc]: https://music.apple.com/us/song/against-decay/1719307672
 [fdfdbc0db9]: https://music.apple.com/us/song/dried-blood-of-gomorrha-extended/1719307673
@@ -9174,7 +9099,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [29ad09a5e8]: https://music.apple.com/us/song/paralyzed/413169353
 [e6a57dbd2f]: https://music.apple.com/us/song/re-birth/413169354
 [6ae3eef4d3]: https://music.apple.com/us/song/circuitry/413169359
-[9a0fae4862]: https://music.apple.com/us/song/mortal-instrumental/413169361
 [7f1648e70a]: https://music.apple.com/us/song/modus-operandi/413169366
 [bf14da776d]: https://music.apple.com/us/song/transparent-species/413169367
 [5b119ced95]: https://music.apple.com/us/song/barcode/413169368
@@ -9293,8 +9217,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [4f3b58ccfd]: https://music.apple.com/us/song/plasticity/413210322
 [eba542c36f]: https://music.apple.com/us/song/replicant/413210323
 [03dd645446]: https://music.apple.com/us/song/guilty-album-version/311272194
-[227a2dec74]: https://music.apple.com/us/song/guilty-mosimann-instrumental/311272227
-[6468b1785e]: https://music.apple.com/us/song/guilty-juno-reactor-instrumental/311272234
 [0a870712e1]: https://music.apple.com/us/song/savage-freedom/1679593391
 [f52706e18f]: https://music.apple.com/us/song/democracy/1679593658
 [b219b4dfb0]: https://music.apple.com/us/song/prozac-people/1679593907
@@ -9516,7 +9438,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [be13304eb0]: https://music.apple.com/us/song/the-keeper-of-the-margarita/981087390
 [35d12b77fa]: https://music.apple.com/us/song/engel-single-version/1873305063
 [6a761b43a1]: https://music.apple.com/us/song/rammstein-eskimos-egypt-radio-edit/1873305223
-[038d8a4be7]: https://music.apple.com/us/song/rammstein-eskimos-egypt-instrumental-edit/1873305224
 [f5b9f88a54]: https://music.apple.com/us/song/moving-beyond/1849602746
 [42c2daf810]: https://music.apple.com/us/song/the-gods-of-void/1849602989
 [a69e9f0778]: https://music.apple.com/us/song/paradise-now/1849602994
@@ -10220,7 +10141,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [975ec542aa]: https://music.apple.com/us/song/kathys-song-c-64-version/1818803387
 [58833642fe]: https://music.apple.com/us/song/asche-zu-asche-studio-version/1873307529
 [d2b3f79786]: https://music.apple.com/us/song/sonne-single-version/1873305977
-[c13a665c32]: https://music.apple.com/us/song/sonne-instrumental/1873306121
 [3a145cc53e]: https://music.apple.com/us/song/naked/413171618
 [7863df3d9d]: https://music.apple.com/us/song/i-am-the-rain/413171624
 [c6de4d42b9]: https://music.apple.com/us/song/house-on-fire/413171634
@@ -10988,7 +10908,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [dce4ae9fb5]: https://music.apple.com/us/song/coward/279892290
 [4e9a6004d2]: https://music.apple.com/us/song/reset/279892371
 [463a10da76]: https://music.apple.com/us/song/blondi-vocal/1719672244
-[4cf046e7f6]: https://music.apple.com/us/song/blondi-instrumental/1719672246
 [98a4b4ca93]: https://music.apple.com/us/song/maiden/1719320771
 [5a468e9180]: https://music.apple.com/us/song/churist-churist/1719320772
 [e546ae5f9d]: https://music.apple.com/us/song/dont-go/1719320773
@@ -12105,7 +12024,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [7621c00a25]: https://music.apple.com/us/song/gib-mir-deine-augen/1873307372
 [996214e054]: https://music.apple.com/us/song/mein-herz-brennt-video-edit/1873307376
 [7fee7ddc14]: https://music.apple.com/us/song/mein-herz-brennt-boys-noize-rmx/1873307558
-[5254a3411b]: https://music.apple.com/us/song/mein-herz-brennt-piano-instrumental/1873307559
 [bafe35a6ea]: https://music.apple.com/us/song/ghouldiggers/948656370
 [7a504eb3d4]: https://music.apple.com/us/song/double-tap/948656371
 [66ea896fba]: https://music.apple.com/us/song/freefall/948656372
@@ -12180,7 +12098,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [4e1be14b38]: https://music.apple.com/us/song/i-heart-you/523546856
 [7fa356d4eb]: https://music.apple.com/us/song/immortal-single-edit/1675681000
 [511da4f249]: https://music.apple.com/us/song/bros-in-nwo/1675681004
-[84cb03fe29]: https://music.apple.com/us/song/1982-instrumental/1675681098
 [e2e5c21080]: https://music.apple.com/us/song/sitchin-a-immortal-hybrids/1675681107
 [e4caaf9328]: https://music.apple.com/us/song/sitchin-b-immortal-hybrids/1675681109
 [de3d356b22]: https://music.apple.com/us/song/the-industrialist/950232283
@@ -12840,7 +12757,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [a5bac0d2fe]: https://music.apple.com/us/song/schiz-o-topia/1260794915
 [e95a259f95]: https://music.apple.com/us/song/we-are-transitory/1260794916
 [195fc4be79]: https://music.apple.com/us/song/the-devil-cold-therapy-cover-cold-therapy-cover/1260852631
-[12ef9f4f81]: https://music.apple.com/us/song/the-devil-instrumental-instrumental/1260852633
 [36e1b5a4a3]: https://music.apple.com/us/song/the-devil-sektor-o-cover-sektor-o-cover/1260852634
 [3f012383f9]: https://music.apple.com/us/song/the-devil-1991-version-1991-version/1260852636
 [1e7ce83a90]: https://music.apple.com/us/song/however-it-may-end/1348809469
@@ -13480,16 +13396,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [7cc0b83115]: https://music.apple.com/us/song/american-psycho/1575713144
 [fc6d2cd919]: https://music.apple.com/us/song/juke-joint-jezebel-2021/1583716782
 [7570987189]: https://music.apple.com/us/song/betrayer/1579912474
-[818e6cca30]: https://music.apple.com/us/song/recode-instrumental/1582029928
-[84412c8f64]: https://music.apple.com/us/song/disruptor-instrumental/1582030241
-[69bb1b642a]: https://music.apple.com/us/song/aggression-continuum-instrumental/1582030245
-[96df18cdfe]: https://music.apple.com/us/song/purity-instrumental/1582030249
-[5070b25386]: https://music.apple.com/us/song/fuel-injected-suicide-machine-instrumental/1582030254
-[a24eb23533]: https://music.apple.com/us/song/collapse-instrumental/1582030258
-[8cbebb790f]: https://music.apple.com/us/song/manufactured-hope-instrumental/1582030265
-[94a83b0b8b]: https://music.apple.com/us/song/cognitive-dissonance-instrumental/1582030733
-[627fed9a33]: https://music.apple.com/us/song/monolith-instrumental/1582030737
-[5a647382af]: https://music.apple.com/us/song/end-of-line-instrumental/1582031055
 [36077908cf]: https://music.apple.com/us/song/bark-at-the-moon/1583013003
 [8efb98018a]: https://music.apple.com/us/song/alert-level/1570612602
 [38482c5830]: https://music.apple.com/us/song/good-trouble/1570612607
@@ -13540,10 +13446,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [78963e98cc]: https://music.apple.com/us/song/scared-half-to-death/1621773124
 [c6cc08276d]: https://music.apple.com/us/song/k%C3%BChlwalda/1621773125
 [029cb3c32b]: https://music.apple.com/us/song/nullum-crimen-sine-lege/1621773426
-[8b4318e972]: https://music.apple.com/us/song/justin-kohlenklau-instrumental/1621773427
-[aee7535bfd]: https://music.apple.com/us/song/scared-half-to-death-instrumental/1621773428
-[ce2b5a8887]: https://music.apple.com/us/song/k%C3%BChlwalda-instrumental/1621773429
-[b7ebab3830]: https://music.apple.com/us/song/nullum-crimen-sine-lege-instrumental/1621773430
 [4cc69d4bd5]: https://music.apple.com/us/song/baptise-bless-bleed/1623072443
 [231997f557]: https://music.apple.com/us/song/speak-of-sin/1623072444
 [ebdbd62c48]: https://music.apple.com/us/song/tarantula/1623072445
@@ -13612,10 +13514,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [e7fef181be]: https://music.apple.com/us/song/giftkeks/1719011364
 [8a4d192dee]: https://music.apple.com/us/song/draw-your-terminal-breath/1719011365
 [f90a40ada9]: https://music.apple.com/us/song/du-hast-kein-herz/1719011366
-[e75439b7a5]: https://music.apple.com/us/song/silent-running-instrumental/1719011367
-[8ea53a2b8d]: https://music.apple.com/us/song/giftkeks-instrumental/1719011368
-[784952524b]: https://music.apple.com/us/song/draw-your-terminal-breath-instrumental/1719011369
-[4fc2f73f1d]: https://music.apple.com/us/song/du-hast-kein-herz-instrumental/1719011370
 [9a8b5c14d5]: https://music.apple.com/us/song/wait-single-edit/1681446351
 [d6044aded8]: https://music.apple.com/us/song/wait-extended/1681446352
 [952d6a9aae]: https://music.apple.com/us/song/electric-sun/1678027889
@@ -13757,18 +13655,10 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [a67cff952d]: https://music.apple.com/us/song/schlossgheist/1719286140
 [f057a13988]: https://music.apple.com/us/song/killing-a-spider/1719286141
 [867966c2d9]: https://music.apple.com/us/song/the-steifel/1719286142
-[93340882bc]: https://music.apple.com/us/song/tanz-den-tod-instrumental/1719286143
-[f785c11022]: https://music.apple.com/us/song/schlossgheist-instrumental/1719286144
-[ed48e5b86e]: https://music.apple.com/us/song/killing-a-spider-instrumental/1719286145
-[2c47c9743c]: https://music.apple.com/us/song/the-steifel-instrumental/1719286146
 [1b2c036fb8]: https://music.apple.com/us/song/the-demon-uterus/1785455178
 [b84ac9220c]: https://music.apple.com/us/song/chew-chew-chew-rko-edit/1785455389
 [af0bcb335d]: https://music.apple.com/us/song/chamber-hunter/1785455390
 [6c57e93d57]: https://music.apple.com/us/song/measure-of-hope/1785455391
-[7f0f820962]: https://music.apple.com/us/song/the-demon-uterus-instrumental/1785455392
-[7a62510754]: https://music.apple.com/us/song/chew-chew-chew-instrumental/1785455393
-[47c7dbecf4]: https://music.apple.com/us/song/chamber-hunter-instrumental/1785455394
-[38ae66fe56]: https://music.apple.com/us/song/measure-of-hope-instrumental/1785455395
 [7f4879f855]: https://music.apple.com/us/song/wie-lange-noch/1735924315
 [946a45105a]: https://music.apple.com/us/song/ist-ist/1735924316
 [cfa2b4ee3c]: https://music.apple.com/us/song/pestalozzi/1735924317
@@ -13969,7 +13859,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [0ec9c18abf]: https://music.apple.com/us/song/down-here/1823117479
 [4f60544a48]: https://music.apple.com/us/song/on-collision-course/1834892570
 [03582ff583]: https://music.apple.com/us/song/siren-song-rework/1836327943
-[9240cfc074]: https://music.apple.com/us/song/siren-song-rework-instrumental/1836327944
 [2fa5ac4f0b]: https://music.apple.com/us/song/meadowlark/1824279922
 [abb16403aa]: https://music.apple.com/us/song/titanis-feat-kuntari/1824279929
 [9e021f8b4f]: https://music.apple.com/us/song/mute-swan-feat-megan-osztrosits/1824279930
@@ -14024,10 +13913,6 @@ Industrial and industrial-adjacent studio recordings, EPs, and standalone single
 [be427871f6]: https://music.apple.com/us/song/death-sprouts/1854050255
 [463b479e35]: https://music.apple.com/us/song/the-beastly-hun/1854050256
 [9efb55025d]: https://music.apple.com/us/song/on-the-battlefield/1854050257
-[c435351d13]: https://music.apple.com/us/song/zerebral-date-instrumental/1854050258
-[fb04395094]: https://music.apple.com/us/song/death-sprouts-instrumental/1854050259
-[c3865748f2]: https://music.apple.com/us/song/the-beastly-hun-instrumental/1854050260
-[431b512faa]: https://music.apple.com/us/song/on-the-battlefield-instrumental/1854050261
 [ae343cfc79]: https://music.apple.com/us/song/intro-nine-inch-noize-version/1893171322
 [7f2b912f20]: https://music.apple.com/us/song/vessel-nine-inch-noize-version/1893171323
 [e497822741]: https://music.apple.com/us/song/shes-gone-away-nine-inch-noize-version/1893171324
